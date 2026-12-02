@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- A microphone: a glossy coral head, a silver holder and foot. The voice button in a conversation. -->
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb199"/><stop offset="0.45" stop-color="#ff6b4a"/><stop offset="1" stop-color="#d93a1f"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f7fa"/><stop offset="1" stop-color="#aebccb"/>
+    </linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d6b54"/><stop offset="1" stop-color="#1e3a2c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="48" cy="90" rx="24" ry="3.4" fill="#000" opacity="0.16"/>
+  <path d="M24 44 a24 24 0 0 0 48 0" fill="none" stroke="url(#s)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M24 44 a24 24 0 0 0 48 0" fill="none" stroke="#8e9eb0" stroke-width="1.2" stroke-linecap="round" opacity="0.5" transform="translate(0 3.4)"/>
+  <rect x="44.500" y="67" width="7" height="13" rx="2" fill="url(#s)"/>
+  <rect x="30" y="78" width="36" height="9" rx="4.500" fill="url(#f)"/>
+  <rect x="32" y="8" width="32" height="54" rx="16" fill="url(#h)" stroke="#b92f18" stroke-width="1.5"/>
+  <g stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.55">
+    <path d="M40 34 H56"/><path d="M40 42 H56"/><path d="M41 50 H55"/>
+  </g>
+  <path d="M38 24 Q39 14 48 13" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity="0.9"/>
+</svg>
