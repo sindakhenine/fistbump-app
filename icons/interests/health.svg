@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Health: a red heart with a white heartbeat across it. -->
+  <defs><radialGradient id="r" cx="0.36" cy="0.3" r="0.9"><stop offset="0" stop-color="#ffa3a3"/><stop offset="0.55" stop-color="#f0434f"/><stop offset="1" stop-color="#c41f3a"/></radialGradient></defs>
+  <ellipse cx="48" cy="91" rx="20" ry="4" fill="#1e3a2c" opacity="0.16"/><path d="M48 86 C19 65 6 49 6 32 C6 17 18 8 30 8 C38 8 44 12 48 19 C52 12 58 8 66 8 C78 8 90 17 90 32 C90 49 77 65 48 86 Z" fill="url(#r)" stroke="#8e1226" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 29 C17 21 22 16 30 15" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity="0.8"/><path d="M14 47 H31 L38 33 L47 62 L55 40 L59 47 H82" fill="none" stroke="#fff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+  <!-- Hot Scale: a big gauge from cold blue to hot red with a round glossy player as its hub, the
+       needle in its hand. A cold player in a bobble hat sits at one end and a hot one with a
+       flame at the other, over a slider with a glossy knob. -->
+  <defs>
+    <radialGradient id="h-yellow" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff4a8"/><stop offset="0.45" stop-color="#ffd23f"/>
+      <stop offset="0.85" stop-color="#f6a400"/><stop offset="1" stop-color="#d77f00"/>
+    </radialGradient>
+    <radialGradient id="h-cold" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e2f6ff"/><stop offset="0.45" stop-color="#6cc4ff"/>
+      <stop offset="0.85" stop-color="#2f8dff"/><stop offset="1" stop-color="#1b5fd0"/>
+    </radialGradient>
+    <radialGradient id="h-hot" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffe0cf"/><stop offset="0.45" stop-color="#ff7a52"/>
+      <stop offset="0.85" stop-color="#f43d2e"/><stop offset="1" stop-color="#bd1f1f"/>
+    </radialGradient>
+    <linearGradient id="h-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d3ee"/>
+    </linearGradient>
+    <linearGradient id="h-dial" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a8c"/><stop offset="1" stop-color="#1c1257"/>
+    </linearGradient>
+    <linearGradient id="h-needle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd23f"/>
+    </linearGradient>
+    <linearGradient id="h-track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f8dff"/><stop offset="0.3" stop-color="#2fd6c0"/>
+      <stop offset="0.55" stop-color="#ffd23f"/><stop offset="0.8" stop-color="#ff8f2e"/>
+      <stop offset="1" stop-color="#ff3355"/>
+    </linearGradient>
+    <radialGradient id="h-knob" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#f1f4fb"/><stop offset="1" stop-color="#aab4d0"/>
+    </radialGradient>
+    <linearGradient id="h-hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe6ff"/>
+    </linearGradient>
+    <linearGradient id="h-flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/><stop offset="0.6" stop-color="#ffb02e"/><stop offset="1" stop-color="#fff2a0"/>
+    </linearGradient>
+    <radialGradient id="h-shine" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="120" cy="143" rx="100" ry="6" fill="#000" opacity="0.22"/>
+
+  <!-- The gauge: half a circle, five bands from cold to hot. -->
+  <path d="M50 106 A70 70 0 0 1 190 106 V110 a5 5 0 0 1 -5 5 H55 a5 5 0 0 1 -5 -5 Z" fill="url(#h-rim)" stroke="#8d99c9" stroke-width="1.6"/>
+  <path d="M59 106 A61 61 0 0 1 181 106 Z" fill="url(#h-dial)"/>
+  <g fill="none" stroke-width="17" stroke-linecap="butt">
+    <path d="M68.5 106 A51.5 51.5 0 0 1 78.3 75.7" stroke="#2f8dff"/>
+    <path d="M80.4 73 A51.5 51.5 0 0 1 104.1 57" stroke="#2fd6c0"/>
+    <path d="M107.4 56.1 A51.5 51.5 0 0 1 132.6 56.1" stroke="#ffd23f"/>
+    <path d="M135.9 57 A51.5 51.5 0 0 1 159.6 73" stroke="#ff8f2e"/>
+    <path d="M161.7 75.7 A51.5 51.5 0 0 1 171.5 106" stroke="#ff3355"/>
+  </g>
+  <path d="M71 86 A55 55 0 0 1 116 51.4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- The cold player on the left, in a bobble hat, looking at the needle. -->
+  <g>
+    <circle cx="38" cy="96" r="28" fill="url(#h-cold)"/>
+    <ellipse cx="27" cy="82" rx="10" ry="5.4" fill="url(#h-shine)" transform="rotate(-28 27 82)"/>
+    <ellipse cx="33" cy="96" rx="5.8" ry="6.8" fill="#fff"/>
+    <ellipse cx="50" cy="96" rx="5.8" ry="6.8" fill="#fff"/>
+    <circle cx="35.6" cy="96.4" r="3.2" fill="#1b2130"/>
+    <circle cx="52.6" cy="96.4" r="3.2" fill="#1b2130"/>
+    <circle cx="36.6" cy="95.2" r="1.1" fill="#fff"/>
+    <circle cx="53.6" cy="95.2" r="1.1" fill="#fff"/>
+    <ellipse cx="42" cy="112" rx="4" ry="3.4" fill="#123a8c"/>
+    <ellipse cx="22" cy="106" rx="4.6" ry="2.6" fill="#d3ecff" opacity="0.75"/>
+    <path d="M12 86 C12 66 26 60 38 60 C50 60 64 66 64 86 C52 80 24 80 12 86 Z" fill="url(#h-hat)" stroke="#7fa6e8" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M11 88 C24 80 52 80 65 88 C65 84 64 80 62.6 77 C50 71 26 71 13.4 77 C12 80 11 84 11 88 Z" fill="#6cc4ff" stroke="#2f6fd6" stroke-width="1.2" stroke-linejoin="round"/>
+    <circle cx="38" cy="56" r="7.4" fill="url(#h-hat)" stroke="#7fa6e8" stroke-width="1.2"/>
+    <ellipse cx="35.6" cy="53.4" rx="2.6" ry="1.5" fill="#fff"/>
+  </g>
+
+  <!-- The hot player on the right, a flame on its head, grinning. -->
+  <g>
+    <path d="M202 74 C190 62 198 52 201 42 C205 51 212 49 211 39 C221 49 222 62 214 74 Z" fill="url(#h-flame)" stroke="#c23a0c" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M204 72 C199 65 203 59 206 54 C208 60 212 61 212 66 C212 69 210 71 208 72 Z" fill="#fff6c2"/>
+    <circle cx="202" cy="96" r="28" fill="url(#h-hot)"/>
+    <ellipse cx="191" cy="82" rx="10" ry="5.4" fill="url(#h-shine)" transform="rotate(-28 191 82)"/>
+    <ellipse cx="190" cy="94" rx="5.8" ry="6.8" fill="#fff"/>
+    <ellipse cx="207" cy="94" rx="5.8" ry="6.8" fill="#fff"/>
+    <circle cx="187.4" cy="94.4" r="3.2" fill="#1b2130"/>
+    <circle cx="204.4" cy="94.4" r="3.2" fill="#1b2130"/>
+    <circle cx="188.4" cy="93.2" r="1.1" fill="#fff"/>
+    <circle cx="205.4" cy="93.2" r="1.1" fill="#fff"/>
+    <path d="M186 106 C191 115 205 115 211 105 Z" fill="#7a0f12"/>
+    <path d="M189 107.4 C194 109 203 108.6 208.4 106.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="219" cy="104" rx="4.6" ry="2.6" fill="#ffc2a8" opacity="0.75"/>
+  </g>
+
+  <!-- The needle, pointing at the hot side, held by the player in the middle. -->
+  <path d="M114.6 100.6 L161 62 L123.6 108 Z" fill="url(#h-needle)" stroke="#8a5a00" stroke-width="1.4" stroke-linejoin="round"/>
+  <g>
+    <circle cx="120" cy="108" r="27" fill="url(#h-yellow)"/>
+    <ellipse cx="109" cy="94" rx="10" ry="5.4" fill="url(#h-shine)" transform="rotate(-28 109 94)"/>
+    <ellipse cx="111" cy="106" rx="6" ry="7" fill="#fff"/>
+    <ellipse cx="129" cy="106" rx="6" ry="7" fill="#fff"/>
+    <circle cx="113.4" cy="104.6" r="3.4" fill="#1b2130"/>
+    <circle cx="131.4" cy="104.6" r="3.4" fill="#1b2130"/>
+    <circle cx="114.4" cy="103.4" r="1.2" fill="#fff"/>
+    <circle cx="132.4" cy="103.4" r="1.2" fill="#fff"/>
+    <path d="M103 96 C107 92.6 113 92.6 117 95" fill="none" stroke="#8a5200" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M124 93.6 C128 91 134 91.6 137 95" fill="none" stroke="#8a5200" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M112 120 C117 125 125 125 130 119" fill="none" stroke="#6b2a0c" stroke-width="3.6" stroke-linecap="round"/>
+    <ellipse cx="137" cy="116" rx="4.6" ry="2.6" fill="#ff7d6b" opacity="0.5"/>
+  </g>
+
+  <!-- The slider in front, its knob near the hot end. -->
+  <rect x="18" y="126" width="204" height="14" rx="7" fill="url(#h-track)" stroke="#1c1257" stroke-width="1.5"/>
+  <path d="M26 130 H150" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="164" cy="133" r="12.6" fill="url(#h-knob)" stroke="#7f8ab5" stroke-width="1.5"/>
+  <ellipse cx="160" cy="128.6" rx="4.4" ry="2.4" fill="#fff" transform="rotate(-30 160 128.6)"/>
+  <circle cx="164" cy="133" r="4" fill="#ff8f2e"/>
+
+  <!-- Sparkles: a cold one, a warm one. -->
+  <path d="M74 22 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6 Z" fill="#8fe3ff"/>
+  <path d="M166 16 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 Z" fill="#ffd43b"/>
+  <path d="M120 12 l1.4 3.4 3.4 1.4 -3.4 1.4 -1.4 3.4 -1.4 -3.4 -3.4 -1.4 3.4 -1.4 Z" fill="#ff8fd0"/>
+</svg>

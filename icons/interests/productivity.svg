@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Productivity: a turquoise box ticked with a fat white tick. -->
+  <defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b4f7ea"/><stop offset="0.55" stop-color="#27c4b2"/><stop offset="1" stop-color="#0f8f86"/></linearGradient></defs>
+  <ellipse cx="48" cy="91" rx="30" ry="4" fill="#1e3a2c" opacity="0.16"/><rect x="9" y="8" width="78" height="78" rx="21" fill="url(#t)" stroke="#0b6660" stroke-width="1.7"/><path d="M17 36 C18 25 25 18 36 16.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity="0.8"/><path d="M27 49 L42 64 L70 31" fill="none" stroke="#0b6660" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/><path d="M27 49 L42 64 L70 31" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
