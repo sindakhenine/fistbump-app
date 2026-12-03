@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+  <!-- Word Bomb: a big round glossy bomb with a lit fuse and a letter tile on it (I and N, drawn as
+       shapes), between two round players: a blue one who just passed it on, laughing, and a pink
+       one who holds it now, eyes wide. Letter tiles lie in front. -->
+  <defs>
+    <radialGradient id="w-bomb" cx="0.34" cy="0.28" r="0.85">
+      <stop offset="0" stop-color="#b9c4ea"/><stop offset="0.38" stop-color="#4a5488"/><stop offset="1" stop-color="#11142e"/>
+    </radialGradient>
+    <linearGradient id="w-cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f6fd"/><stop offset="1" stop-color="#8793b6"/>
+    </linearGradient>
+    <radialGradient id="w-spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffe45c"/><stop offset="1" stop-color="#ff7a1a"/>
+    </radialGradient>
+    <radialGradient id="w-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd43b" stop-opacity="0.75"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="w-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe9a8"/>
+    </linearGradient>
+    <radialGradient id="w-blue" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e2f6ff"/><stop offset="0.45" stop-color="#5cc2ff"/>
+      <stop offset="0.85" stop-color="#2f8dff"/><stop offset="1" stop-color="#1b5fd0"/>
+    </radialGradient>
+    <radialGradient id="w-pink" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffe3f1"/><stop offset="0.45" stop-color="#ff7ab8"/>
+      <stop offset="0.85" stop-color="#f23d8c"/><stop offset="1" stop-color="#b81f66"/>
+    </radialGradient>
+    <radialGradient id="w-shine" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="120" cy="143" rx="102" ry="6" fill="#000" opacity="0.22"/>
+
+  <!-- The blue player on the left: it found its word, and laughs. -->
+  <g>
+    <circle cx="40" cy="100" r="28" fill="url(#w-blue)"/>
+    <ellipse cx="29" cy="86" rx="10" ry="5.4" fill="url(#w-shine)" transform="rotate(-28 29 86)"/>
+    <path d="M27 97 C30 92 36 92 39 97" fill="none" stroke="#123a8c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M45 97 C48 92 54 92 57 97" fill="none" stroke="#123a8c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 106 C35 119 51 119 55 106 Z" fill="#0f2f78"/>
+    <path d="M33 107.4 C39 109.4 47 109.4 52.4 107.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="22" cy="106" rx="4.6" ry="2.6" fill="#d3ecff" opacity="0.75"/>
+    <ellipse cx="60" cy="106" rx="4" ry="2.4" fill="#d3ecff" opacity="0.6"/>
+  </g>
+  <!-- Its word, flying: two tiles, A and T. -->
+  <g transform="rotate(-14 34 44)">
+    <rect x="22" y="33" width="22" height="22" rx="5.5" fill="url(#w-tile)" stroke="#c98500" stroke-width="1.3"/>
+    <path d="M26 36 H38" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M27.6 50.4 L33 38.4 L38.4 50.4 M29.8 46.4 H36.2" fill="none" stroke="#1b2130" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(10 60 34)">
+    <rect x="49" y="23" width="22" height="22" rx="5.5" fill="url(#w-tile)" stroke="#c98500" stroke-width="1.3"/>
+    <path d="M53 26 H65" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M54.4 29.4 H65.6 M60 29.4 V40.6" fill="none" stroke="#1b2130" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- The pink player on the right: it holds the bomb now. -->
+  <g>
+    <circle cx="200" cy="100" r="28" fill="url(#w-pink)"/>
+    <ellipse cx="189" cy="86" rx="10" ry="5.4" fill="url(#w-shine)" transform="rotate(-28 189 86)"/>
+    <ellipse cx="189" cy="97" rx="6.4" ry="7.6" fill="#fff"/>
+    <ellipse cx="206" cy="97" rx="6.4" ry="7.6" fill="#fff"/>
+    <circle cx="186.6" cy="96.4" r="3.2" fill="#1b2130"/>
+    <circle cx="203.6" cy="96.4" r="3.2" fill="#1b2130"/>
+    <circle cx="187.6" cy="95.2" r="1.1" fill="#fff"/>
+    <circle cx="204.6" cy="95.2" r="1.1" fill="#fff"/>
+    <ellipse cx="196" cy="114" rx="4.4" ry="5" fill="#7a0f3c"/>
+    <path d="M181 86 C185 83 190 83 193 85" fill="none" stroke="#8a1450" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M201 84 C205 82 210 83 213 86" fill="none" stroke="#8a1450" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M222 78 C226 84 227 88 224 91 C221 93 217 91 217 87 C217 84 220 81 222 78 Z" fill="#bfe9ff" stroke="#5aa9e6" stroke-width="1"/>
+    <ellipse cx="218" cy="108" rx="4.6" ry="2.6" fill="#ffc2dc" opacity="0.75"/>
+  </g>
+
+  <!-- The fuse and its spark. -->
+  <circle cx="171" cy="20" r="22" fill="url(#w-glow)"/>
+  <path d="M137 41 C141 24 154 17 168 22" fill="none" stroke="#c98a3a" stroke-width="5.4" stroke-linecap="round"/>
+  <path d="M137 41 C141 24 154 17 168 22" fill="none" stroke="#fff0c2" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.6 5"/>
+  <path d="M172 3 L175.4 13 L185.4 9.8 L179.4 18.4 L188 23.2 L177.8 24.6 L178.6 35.4 L171.4 27.8 L163.8 35.4 L165.2 24.8 L155.8 21.8 L164.6 17.8 L159.8 8.8 L169.2 13.2 Z" fill="url(#w-spark)" stroke="#e05a00" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="172" cy="20.4" r="4.2" fill="#fff"/>
+
+  <!-- The bomb. -->
+  <rect x="124" y="34" width="24" height="15" rx="4.6" fill="url(#w-cap)" stroke="#4b556b" stroke-width="1.3" transform="rotate(20 136 41.5)"/>
+  <circle cx="120" cy="90" r="50" fill="url(#w-bomb)" stroke="#070916" stroke-width="1.5"/>
+  <ellipse cx="98" cy="62" rx="20" ry="10.5" fill="url(#w-shine)" transform="rotate(-34 98 62)"/>
+  <path d="M84 110 C93 125 111 133 130 130" fill="none" stroke="#a9b8ee" stroke-width="3.2" stroke-linecap="round" opacity="0.4"/>
+  <!-- Its letter tile: I and N. -->
+  <g transform="rotate(-6 120 94)">
+    <rect x="90" y="74" width="60" height="40" rx="10" fill="url(#w-tile)" stroke="#c98500" stroke-width="1.8"/>
+    <path d="M97 79 H130" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M105 84 V105" fill="none" stroke="#1b2130" stroke-width="5.4" stroke-linecap="round"/>
+    <path d="M118 105 V84 L135 105 V84" fill="none" stroke="#1b2130" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sparkles. -->
+  <path d="M92 14 l2.2 5.4 5.4 2.2 -5.4 2.2 -2.2 5.4 -2.2 -5.4 -5.4 -2.2 5.4 -2.2 Z" fill="#ffd43b"/>
+  <path d="M212 44 l1.8 4.4 4.4 1.8 -4.4 1.8 -1.8 4.4 -1.8 -4.4 -4.4 -1.8 4.4 -1.8 Z" fill="#ff8fd0"/>
+  <path d="M12 60 l1.5 3.6 3.6 1.5 -3.6 1.5 -1.5 3.6 -1.5 -3.6 -3.6 -1.5 3.6 -1.5 Z" fill="#8fe3ff"/>
+</svg>
