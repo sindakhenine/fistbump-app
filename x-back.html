@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Fistbump</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #fafbf6;
+        color: #46594d;
+        font:
+          16px -apple-system,
+          system-ui,
+          sans-serif;
+        text-align: center;
+      }
+      a {
+        display: inline-block;
+        padding: 14px 22px;
+        border-radius: 999px;
+        background: #2f6b4f;
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a id="back" href="/">Back to the Fistbump app</a></p>
+    </main>
+    <script>
+      // "Post the video on X" from the phone apps (docs/design-proposals/x-post/PLAN.md): X's
+      // consent opens in the phone's browser, where the member is usually not signed in to
+      // Fistbump. x-post's callback sends that browser here, and this page hands X's answer to
+      // the app (fistbump://auth?xpost=…), which opens it on its own signed-in page. The app has
+      // done that for every fistbump://auth address since version 1.1.1 (src/world/WorldScreen.tsx,
+      // pageForSignIn). Only these words travel on; anything else goes to the website.
+      var ask = new URLSearchParams(location.search);
+      var how = ask.get('xpost') || '';
+      var key = ask.get('key') || '';
+      var target = '';
+      if (how === 'finish' && /^[A-Za-z0-9_-]{43}$/.test(key)) {
+        target = 'fistbump://auth?xpost=finish&key=' + key;
+      } else if (how === 'refused' || how === 'failed' || how === 'paused') {
+        target = 'fistbump://auth?xpost=' + how;
+      }
+      var words = {
+        ar: 'العودة إلى تطبيق Fistbump',
+        de: 'Zurück zur Fistbump-App',
+        es: 'Volver a la app de Fistbump',
+        fr: 'Retour à l’app Fistbump',
+        hi: 'Fistbump ऐप पर वापस जाएँ',
+        hr: 'Natrag u aplikaciju Fistbump',
+        it: 'Torna all’app Fistbump',
+        ja: 'Fistbump アプリに戻る',
+        ko: 'Fistbump 앱으로 돌아가기',
+        pl: 'Wróć do aplikacji Fistbump',
+        pt: 'Voltar para o app Fistbump',
+        ru: 'Вернуться в приложение Fistbump',
+        tr: 'Fistbump uygulamasına dön',
+        zh: '返回 Fistbump 应用',
+      };
+      var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      var link = document.getElementById('back');
+      if (words[lang]) {
+        link.textContent = words[lang];
+        document.documentElement.lang = lang;
+        if (lang === 'ar') document.documentElement.dir = 'rtl';
+      }
+      if (target) {
+        // The page's own address loses the key at once (a reload or a shared link has none).
+        history.replaceState(null, '', location.pathname);
+        link.href = target;
+        // Some browsers open the app only after a tap: the button stays for that.
+        location.replace(target);
+      } else {
+        location.replace('/');
+      }
+    </script>
+  </body>
+</html>
